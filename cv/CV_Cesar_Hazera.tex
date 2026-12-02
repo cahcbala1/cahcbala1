@@ -1,0 +1,87 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\hyphenpenalty=10000\exhyphenpenalty=10000\emergencystretch=3em
+\usepackage[margin=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+
+\setlist[itemize]{leftmargin=1.4em,itemsep=1pt,topsep=2pt,parsep=0pt}
+
+\newcommand{\proyecto}[2]{\textbf{#1}\hfill\textit{#2}\par\vspace{1pt}}
+\newcommand{\tecnologias}[1]{\par\vspace{2pt}\textbf{Tecnologías:} #1\par\vspace{6pt}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries CESAR AUGUSTO HAZERA COFFRE}\par\vspace{3pt}
+\textbf{Desarrollador de Software Junior \,|\, Estudiante de Desarrollo y Gestión de Software}\par\vspace{2pt}
+Panamá \,|\, \href{mailto:cesar.hazera19@gmail.com}{cesar.hazera19@gmail.com} \,|\,
+\href{https://www.linkedin.com/in/cesar-hazera-140953355}{linkedin.com/in/cesar-hazera-140953355} \,|\,
+\href{https://github.com/cahcbala1}{github.com/cahcbala1}
+\end{center}
+
+\section{Perfil profesional}
+Estudiante de Desarrollo y Gestión de Software con experiencia práctica construyendo APIs REST con Flask, interfaces con
+React y aplicaciones en C\# sobre PostgreSQL y SQL Server. Busco oportunidades junior en backend y bases de datos.
+
+\section{Educación}
+\textbf{Universidad Tecnológica de Panamá (UTP)}\hfill Enero 2024 -- Diciembre 2029 (estimado)\par
+\textit{Lic. en Desarrollo y Gestión de Software}
+
+\section{Habilidades técnicas}
+\textbf{Lenguajes:} Python, C\#, Java, C++, JavaScript, SQL\par
+\textbf{Backend:} Flask, SQLAlchemy, APIs REST, autenticación con JWT, .NET, ADO.NET\par
+\textbf{Frontend y escritorio:} HTML, CSS, JavaScript, React (Vite), Windows Forms\par
+\textbf{Bases de datos:} PostgreSQL, SQL Server, MySQL, SQLite; diseño de esquemas, transacciones y migraciones\par
+\textbf{Nube y datos:} AWS (Amazon S3), Databricks\par
+\textbf{Herramientas y prácticas:} Git, GitHub, Visual Studio, VS Code, NetBeans; arquitectura en capas, patrón repositorio
+
+\section{Proyectos}
+
+\proyecto{Sistema de Gestión Municipal}{Proyecto académico -- JIC}
+Plataforma web que digitaliza trámites municipales presenciales: permisos de construcción, pago de recolección de basura
+y de placas vehiculares, y reportes ciudadanos. Sigue en desarrollo con miras a su implementación.
+\begin{itemize}
+  \item Desarrollé funcionalidades del backend con Flask y conecté el frontend y el backend mediante endpoints de API.
+  \item Integré SQLAlchemy como ORM con una capa de datos independiente del motor, lo que permitió migrar de SQLite a PostgreSQL.
+\end{itemize}
+\tecnologias{Python, Flask, SQLAlchemy, React, JavaScript, PostgreSQL, SQLite, HTML, CSS}
+
+\proyecto{SIGO -- Sistema de Gestión de Pedidos para restaurante}{\href{https://github.com/cahcbala1/ClaudeAi}{github.com/cahcbala1/ClaudeAi}}
+Aplicación web full stack con roles de administrador, mesero y cocina: registro, preparación, entrega y cobro de pedidos.
+\begin{itemize}
+  \item Construí una API REST en Flask con autenticación JWT y control de acceso por rol en cada endpoint.
+  \item Modelé la base de datos en PostgreSQL con SQLAlchemy, con flujo de estados del pedido y reglas de cobro.
+  \item Desarrollé el frontend en React con rutas protegidas, tablero de cocina y reportes de ventas por día y por mes.
+\end{itemize}
+\tecnologias{Python, Flask, Flask-JWT-Extended, SQLAlchemy, PostgreSQL, React, Vite, JavaScript, CSS}
+
+\proyecto{Sistema de Inventario}{\href{https://github.com/cahcbala1/sistema-inventario-csharp}{github.com/cahcbala1/sistema-inventario-csharp}}
+Aplicación de escritorio de inventario: productos, compras, ventas, ajustes y reporte mensual de saldos.
+\begin{itemize}
+  \item Diseñada en dos capas (datos y presentación) con patrón repositorio: los formularios no contienen SQL.
+  \item Movimientos encabezado/detalle en una sola transacción, con validación de existencias y anulación en lugar de borrado.
+\end{itemize}
+\tecnologias{C\#, .NET, Windows Forms, ADO.NET, SQL Server}
+
+\proyecto{Predicción de Retrasos de Vuelos}{HackathonCopa -- AWS + Databricks}
+Modelo para estimar retrasos de vuelos: almacené los datos en Amazon S3, los procesé con AWS y Databricks
+y contribuí al enfoque predictivo.
+\tecnologias{AWS, Amazon S3, Databricks, modelado predictivo}
+
+\section{Formación complementaria e idiomas}
+\textbf{CS50 -- Introducción a las Ciencias de la Computación}, Harvard University (autodidacta)\par
+\textbf{Google Cloud -- Fundamentos de Cloud Computing} (en curso)\par
+\textbf{Idiomas:} español nativo; inglés intermedio-avanzado en lectura y escritura, intermedio conversacional
+
+\end{document}
