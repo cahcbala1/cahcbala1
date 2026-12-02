@@ -14,7 +14,7 @@
 - 🎓 Estudio la **Licenciatura en Desarrollo y Gestión de Software** en la Universidad Tecnológica de Panamá (UTP).
 - ⚙️ Me enfoco en **backend y bases de datos**: APIs REST con Flask, modelado de datos y migraciones entre motores.
 - 🖥️ También desarrollo **aplicaciones de escritorio en C#** con arquitectura en capas y ADO.NET.
-- ☁️ Estoy estudiando **Google Cloud** y ya trabajé con **AWS y Databricks** en un hackathon.
+- ☁️ Estoy estudiando **Google Cloud** y usé **AWS y Databricks** en el HackathonCopa.
 - 💼 Busco mi primera oportunidad como **desarrollador junior**.
 
 ### Tecnologías
@@ -58,12 +58,12 @@
 | [**SIGO — Gestión de Pedidos**](https://github.com/cahcbala1/sigo-gestion-pedidos) | Sistema web para restaurante con roles de administrador, mesero y cocina: pedidos, cobros y reportes de ventas. | Flask · JWT · PostgreSQL · React |
 | [**Sistema de Inventario**](https://github.com/cahcbala1/sistema-inventario-csharp) | App de escritorio con arquitectura en capas y patrón repositorio: productos, movimientos con transacciones y reporte mensual. | C# · Windows Forms · ADO.NET · SQL Server |
 | **Sistema de Gestión Municipal** | Plataforma para digitalizar trámites municipales: permisos, pagos y reportes ciudadanos. Migración de SQLite a PostgreSQL. *(En desarrollo)* | Flask · SQLAlchemy · React · PostgreSQL |
-| **Predicción de Retrasos de Vuelos** | Modelo para estimar retrasos y horarios de llegada de vuelos (HackathonCopa). | AWS S3 · Databricks |
 
-### Formación complementaria
+### Formación y eventos
 
 - **CS50**: Introducción a las Ciencias de la Computación (Harvard University)
 - **Google Cloud**: Fundamentos de Cloud Computing *(en curso)*
+- **HackathonCopa**: participante en el reto de predicción de retrasos de vuelos con AWS y Databricks
 
 ---
 
